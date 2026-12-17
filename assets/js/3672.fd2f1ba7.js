@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunktakoyaki_docs)?globalThis.webpackChunktakoyaki_docs:globalThis.webpackChunktakoyaki_docs=[]).push([[3672],{73672(a,s,i){i.d(s,{ascii:()=>k});var o=i(85143),t=i(94858);function k(a,s,i){const k=new o.Hl(0,0,i.styleCells);return(0,t.m)(k,0,0,s.text),k.ownership?.finish(0,0,[]),k.toString()}}}]);

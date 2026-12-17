@@ -1,0 +1,1 @@
+(Array.isArray(globalThis.webpackChunktakoyaki_docs)?globalThis.webpackChunktakoyaki_docs:globalThis.webpackChunktakoyaki_docs=[]).push([[5741],{45741(){}}]);

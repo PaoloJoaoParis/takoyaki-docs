@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunktakoyaki_docs)?globalThis.webpackChunktakoyaki_docs:globalThis.webpackChunktakoyaki_docs=[]).push([[4921],{41597(a){a.exports=JSON.parse('{"name":"@easyops-cn/docusaurus-search-local","id":"default"}')}}]);
